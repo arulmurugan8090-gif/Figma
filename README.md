@@ -1,5 +1,5 @@
 # Ex09 Event Registration Web Application
-## Date:
+## Date:13/12/2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration.
@@ -81,6 +81,9 @@ a {
 ```
 
 ## OUTPUT:
+<img width="986" height="642" alt="IMG-20261213-WA0000" src="https://github.com/user-attachments/assets/cc1ab248-6090-4651-ad21-0a842191b19d" />
+<img width="972" height="635" alt="IMG-20261211-WA0045 jpg" src="https://github.com/user-attachments/assets/e4354cb9-a0a0-461b-86b0-74bf29e759a6" />
+<img width="967" height="626" alt="IMG-20261211-WA0044 jpg" src="https://github.com/user-attachments/assets/bfe9ea29-e00e-4e56-b9b5-4ac7b0dd62ef" />
 
 
 ## RESULT:
