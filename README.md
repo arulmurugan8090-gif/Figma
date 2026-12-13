@@ -33,7 +33,52 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+```
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box" ><img class="sports-day-events" src="img/sports-day-events.svg" /></div>
+</body>
+</html>
 
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  min-height: 100%;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
+
+.box {
+  display: flex;
+  align-items: flex-start;
+  min-width: 1512px;
+}
+
+.box .sports-day-events {
+  position: fixed;
+  width: 1512px;
+  height: 982px;
+  z-index: 1;
+}
+```
 
 ## OUTPUT:
 
